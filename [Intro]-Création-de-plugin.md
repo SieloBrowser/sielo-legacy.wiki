@@ -1,2 +1,5 @@
-# Bienvenue
+# Sielo et les plugins
 Bienvenue sur cette petite suite de tutoriels qui a pour but d'expliquer ce qu'est un plugin pour Sielo et vous apprendre à en réaliser.
+
+## Détails techniques
+Avant de commencer, il vous faut impérativement savoir que les plugins sont fait en C++. Vous aurez à votre disposition toute la puissance de Qt, mais aussi l'API de Sielo ! Si ni Qt, ni C++ ne vous parle, je vous conseille d'aller apprendre ce merveilleux langage avec [un très bon cours](#) de [gbdivers](#).
