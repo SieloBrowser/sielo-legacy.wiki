@@ -28,4 +28,4 @@ C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler
  - MyPlugin.dll - si vous êtes sur Windows
  - MyPlugin.? - si vous êtes sur macOS / OSX
  - MyPlugin.so - si vous êtes sur Linux
-Ensuite, vous n'avez plus qu'à le distribuer ! Si vous le souhaitez, vous pouvez même nous [le soumettre](#) pour qu'il soit présenter sur [notre site](http://feldrise.com) ou même peut-être intégré dans les plugins par défaut !
+Ensuite, vous n'avez plus qu'à le distribuer ! Si vous le souhaitez, vous pouvez même nous [le soumettre](mailto:san@antonio.net) pour qu'il soit présenter sur [notre site](http://feldrise.com) ou même peut-être intégré dans les plugins par défaut !
