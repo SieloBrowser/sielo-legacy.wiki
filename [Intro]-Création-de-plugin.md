@@ -22,3 +22,10 @@ Sielo averti tous les plugins lorsque :
  - la page web veut charger quelque chose - Sielo donne alors au plugin un pointeur sur la page en question, l'URL qui va être chargée, et quelques informations complémentaires.
 
 Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (clique de la souris, touche du clavier pressée, etc.), Sielo vous fournira alors toutes le informations dont vous aurez besoin (objet où l'événement est appelé, le type de l'objet, etc.).
+
+## Et à la fin ?
+C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler. Ensuite, vous devriez vous retrouver avec un fichier : 
+ - MyPlugin.dll - si vous êtes sur Windows
+ - MyPlugin.? - si vous êtes sur macOS / OSX
+ - MyPlugin.so - si vous êtes sur Linux
+Ensuite, vous n'avez plus qu'à le distribuer ! Si vous le souhaitez, vous pouvez même nous [le soumettre](#) pour qu'il soit présenter sur [notre site](http://feldrise.com) ou même peut-être intégré dans les plugins par défaut !
