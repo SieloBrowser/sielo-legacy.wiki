@@ -3,3 +3,13 @@ Bienvenue sur cette petite suite de tutoriels qui a pour but d'expliquer ce qu'e
 
 ## Détails techniques
 Avant de commencer, il vous faut impérativement savoir que les plugins sont fait en C++. Vous aurez à votre disposition toute la puissance de Qt, mais aussi l'API de Sielo ! Si ni Qt, ni C++ ne vous parle, je vous conseille d'aller apprendre ce merveilleux langage avec un [très bon cours](http://guillaume.belz.free.fr/doku.php?id=programmez_avec_le_langage_c) de [gbdivers](https://github.com/GuillaumeBelz) ou pour ceux qui n'ont pas peur de l'anglais le livre [C++ primer (5eme edition)](https://www.amazon.com/Primer-5th-Stanley-B-Lippman/dp/0321714113).
+
+## Tout une structure
+Et oui, les plugins de Sielo ont une certaine structure. Il y a les fichiers que vous devrez forcément créé, et ceux qui sont facultatifs. _je partirais du principe que vous utilisez QMake_
+#### Les fichiers obligatoire
+ - MyPlugin.pro - Ce fichier est utilisé pour le système de build. On en fera une utilisation normale.
+ - MyPlugin.hpp - Ce fichier est le fichier principal. C'est un peu comme le main. Vous y mettrez une classe `MyPlugin` qui devra __obligatoirement hérité de `PluginInterface`__
+#### Les fichiers facultatifs
+ - MyPlugin.qrc - Utiliser pour le système de ressources de Qt.
+ - Les autres classes - vous pouvez en créer autant que vous le souhaitez.
+ - Les traductions - Nous n'imposons rien.
