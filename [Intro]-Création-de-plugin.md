@@ -8,7 +8,7 @@ Avant de commencer, il vous faut impérativement savoir que les plugins sont fai
 Et oui, les plugins de Sielo ont une certaine structure. Il y a les fichiers que vous devrez forcément créé, et ceux qui sont facultatifs. _je partirais du principe que vous utilisez QMake_
 #### Les fichiers obligatoire
  - MyPlugin.pro - Ce fichier est utilisé pour le système de build. On en fera une utilisation normale.
- - MyPlugin.hpp - Ce fichier est le fichier principal. C'est un peu comme le main. Vous y mettrez une classe `MyPlugin` qui devra __obligatoirement hérité de `PluginInterface`__
+ - MyPlugin.hpp - Ce fichier est le fichier principal. C'est un peu comme le main. Vous y mettrez une classe `MyPlugin` qui devra __obligatoirement hérité de `PluginInterface`__ dans laquelle il y aura aussi les informations du plugin comme son nom, une description, la version, etc.
 #### Les fichiers facultatifs
  - MyPlugin.qrc - Utiliser pour le système de ressources de Qt.
  - Les autres classes - vous pouvez en créer autant que vous le souhaitez.
