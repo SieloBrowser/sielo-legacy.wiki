@@ -24,7 +24,7 @@ Sielo averti tous les plugins lorsque :
 Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (clique de la souris, touche du clavier pressée, etc.), Sielo vous fournira alors toutes le informations dont vous aurez besoin (objet où l'événement est appelé, le type de l'objet, etc.).
 
 ## Et à la fin ?
-C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler. Ensuite, vous devriez vous retrouver avec un fichier : 
+C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler. Vous devriez vous retrouver avec un fichier : 
  - MyPlugin.dll - si vous êtes sur Windows
  - MyPlugin.? - si vous êtes sur macOS / OSX
  - MyPlugin.so - si vous êtes sur Linux
