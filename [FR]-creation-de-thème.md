@@ -10,4 +10,23 @@ Voilà pour le strict minimum, mais avec ça votre thème ne pourra pas faire gr
  - Des fichiers `linux.sss`, `mac.sss` et `windows.sss` si vous voulez ajouter des choses spécifiques aux systèmes d'exploitation à vos thèmes.
 
 ## Les icônes
-Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela c'est très simple, créer votre icône et ajouter la à votre thème en lui donnant le nom correspondant ; par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. Pour vous aider, voici [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
+Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela c'est très simple, créer votre icône et ajouter la à votre thème en lui donnant le nom correspondant ; par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. 
+Pour vous aider, voici [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
+
+Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une, mais vous devrez ajouter ceci au tout début : 
+```
+[Icon Theme]
+Name=nom_du_theme
+Comment=Une description pour le thème
+Directories=images/edit,images/other,images/preferences,images/tabs
+```
+En remplacent bien sur les dossiers par les dossiers de vos icônes.
+Ensuite, pour chaque dossier vous devrez rajouter ceci en dessous dans votre fichier `theme.index` : 
+```
+[chemin/du/dossier]
+Size=*taille des icônes (ex : "128")*
+Context=Apps
+Type=Scalable
+MinSize=*taille minimum que peuvent avoir les icônes (je recommande "16")*
+MaxSize=*taille maximum que peuvent avoir les icônes (je recommande "128")*
+```
