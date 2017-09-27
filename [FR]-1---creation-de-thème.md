@@ -6,7 +6,7 @@ Un thème est en réalité un dossier qui sera ensuite compressé avec un logici
  - Un fichier `theme.png` qui sera le logo de votre thème.
 Voilà pour le strict minimum, mais avec ça votre thème ne pourra pas faire grand chose. C'est pour ça que plusieurs choses peuvent être aussi ajouter : 
  - Les icônes du thème, généralement mises dans un dossier `images`. 
- - Un fichier `theme.index` qui servira à référencer vos icônes pour indiquer à Sielo qu'ils existent. **Se fichier est obligatoire si vous voulez faire fonctionner vos icônes !**
+ - Un fichier index.theme` qui servira à référencer vos icônes pour indiquer à Sielo qu'ils existent. **Se fichier est obligatoire si vous voulez faire fonctionner vos icônes !**
  - Des fichiers `linux.sss`, `mac.sss` et `windows.sss` si vous voulez ajouter des choses spécifiques aux systèmes d'exploitation à vos thèmes.
 
 ## Les icônes
@@ -21,7 +21,7 @@ Comment=Une description pour le thème
 Directories=images/edit,images/other,images/preferences,images/tabs
 ```
 En remplacent bien sur les dossiers par les dossiers de vos icônes.
-Ensuite, pour chaque dossier vous devrez rajouter ceci en dessous dans votre fichier `theme.index` : 
+Ensuite, pour chaque dossier vous devrez rajouter ceci en dessous dans votre fichier `index.theme` : 
 ```
 [chemin/du/dossier]
 Size=*taille des icônes (ex : "128")*
@@ -30,3 +30,4 @@ Type=Scalable
 MinSize=*taille minimum que peuvent avoir les icônes (je recommande "16")*
 MaxSize=*taille maximum que peuvent avoir les icônes (je recommande "128")*
 ```
+Bien sur, vous pouvez prendre modèle sur [le fichier `index.theme`](https://github.com/Feldrise/SieloNavigateur/blob/maynapeh/data/themes/sielo_default/index.theme) du thème par défaut de Sielo.
