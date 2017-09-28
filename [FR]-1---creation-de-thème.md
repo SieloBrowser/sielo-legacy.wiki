@@ -48,7 +48,11 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 ![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details.jpg)
 ![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details2.jpg)
 `#tabbarwidget` : la barre entière, contenant les onglets et les boutons.
+
 `#tabbarwidget::tab` les onglets, qui peuvent être dans l'état `selected` et `hovere`.
+
 `#tabwidget-button-addtab` pour le bouton d'ajout d'un onglet. Utile pour le redimensionner, mais éviter de changer son icône là.
+
 `#tabwidget-button-preferences`pour le bouton des menus. Utile pour le redimensionner, mais éviter de changer son icône là.
+
 `#tab-icon` pour avoir accès aux propriétés des icônes des onglets.
