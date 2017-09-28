@@ -43,7 +43,12 @@ Utiliser le CSS permet donc d'accéder aux éléments grâce à leur ID. Par exe
 ### propriétés (une liste complète est en rédaction)
 Vous avez accès à presque la totalité des propriétés CSS : les margins, Les padding, Les bordures, les couleurs (ainsi que les couleurs de fond et même les images de fond) et d'autres. Vous pouvez utiliser aussi des propriétés spécifique pour les icônes : `sproperty-icon` et `sproperty-iconSize`.
 ### éléments
-Il y a de nombreux éléments dans Sielo : 
+Il y a de nombreux éléments personnalisable dans Sielo : 
 #### la barre d'onglets 
 ![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details.jpg)
 ![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details2.jpg)
+`#tabbarwidget` : la barre entière, contenant les onglets et les boutons.
+`#tabbarwidget::tab` les onglets, qui peuvent être dans l'état `selected` et `hovere`.
+`#tabwidget-button-addtab` pour le bouton d'ajout d'un onglet. Utile pour le redimensionner, mais éviter de changer son icône là.
+`#tabwidget-button-preferences`pour le bouton des menus. Utile pour le redimensionner, mais éviter de changer son icône là.
+`#tab-icon` pour avoir accès aux propriétés des icônes des onglets.
