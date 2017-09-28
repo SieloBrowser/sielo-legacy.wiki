@@ -56,3 +56,5 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 `#tabwidget-button-preferences`pour le bouton des menus. Utile pour le redimensionner, mais éviter de changer son icône là.
 
 `#tab-icon` pour avoir accès aux propriétés des icônes des onglets.
+
+![Détails de la barre d'adresse](https://feldrise.com/Sielo/tutos/themes/addressbar-details.jpg)
