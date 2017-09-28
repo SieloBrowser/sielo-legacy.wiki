@@ -1,3 +1,5 @@
 Propriété | Description | Applicable sur
 --------- | ----------- | --------------
 `background` | fond de l'objet (méthode générique) | tous les objets
+`background-color` | la couleur de fond utilisée sur l'objet | tous les objets
+`background-image` | l'image de fond de l'objet. Les parties transparentes de l'image feront ressortir la couleur de fond | tous les objets
