@@ -32,10 +32,17 @@ MaxSize=*taille maximum que peuvent avoir les icônes (je recommande "128")*
 Bien sur, vous pouvez prendre modèle sur [le fichier `index.theme`](https://github.com/Feldrise/SieloNavigateur/blob/maynapeh/data/themes/sielo_default/index.theme) du thème par défaut de Sielo.
 
 ## l'interface
+### généralité
 Pour créer votre interface, il vous faudra un minimum de maîtrise du CSS. Bien sûr vous pouvez choisir d'accompagner vos icône avec l'interface par défaut, auquel cas vous pouvez directement prendre le dossier `main.sss` du thème par défaut et les icônes du bouton flottant (qui se trouve à la racine du dossier `image`).
-Utiliser le CSS permet donc d'accéder aux éléments grâce à leur ID. Par exemple, pour modifier l'apparence de la barre d'URL il faut faire ceci : 
+Utiliser le CSS permet donc d'accéder aux éléments grâce à leur ID. Par exemple, De plus, il y a possibilité d'accéder à un élément dans un certain état en rajoutant `:etat`. Par exemple pour modifier un bouton lorsqu'il est appuyer : `:pressed`.
 ``` css
-#addressbar {
+#objectid:state {
     /* Votre code */
 }
 ```
+### propriétés
+Vous avez accès à presque la totalité des propriétés CSS : les margins, Les padding, Les bordures, les couleurs (ainsi que les couleurs de fond et même les images de fond) et d'autres. Vous pouvez utiliser aussi des propriétés spécifique pour les icônes : `sproperty-icon` et `sproperty-iconSize`.
+### éléments
+Il y a de nombreux éléments dans Sielo : 
+#### la barre d'onglets 
+[Image]
