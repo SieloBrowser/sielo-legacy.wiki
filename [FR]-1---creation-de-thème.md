@@ -40,9 +40,10 @@ Utiliser le CSS permet donc d'accéder aux éléments grâce à leur ID. Par exe
     /* Votre code */
 }
 ```
-### propriétés
+### propriétés (une liste complète est en rédaction)
 Vous avez accès à presque la totalité des propriétés CSS : les margins, Les padding, Les bordures, les couleurs (ainsi que les couleurs de fond et même les images de fond) et d'autres. Vous pouvez utiliser aussi des propriétés spécifique pour les icônes : `sproperty-icon` et `sproperty-iconSize`.
 ### éléments
 Il y a de nombreux éléments dans Sielo : 
 #### la barre d'onglets 
-[Image]
+![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details.jpg)
+![Détails des espaces d'onglets 1](https://feldrise.com/Sielo/tutos/themes/tabs-details2.jpg)
