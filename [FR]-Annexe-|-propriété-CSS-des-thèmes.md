@@ -7,3 +7,7 @@ Propriété | Description | Applicable sur
 `background-position` | détermine la position du fond (`bottom`, `right`, `top` ou `left` qui peuvent être combiné) | tous les objets
 `background-attachment` | détermine si le fond "scroll" avec l'objet (`scolled` par défaut ou `fixed`) | tous les objets
 `border` | propriété rapide pour modifier les bords. Équivaut à utiliser `border-color`, `border-style` et/ou `border-width`. Exemple d'utilisation : `border: 1px solid white` | tous les objets
+`border-top` | équivalent de `border` pour les bordures du dessus | tous les objets
+`border-right` | équivalent de `border` pour les bordures de droite | tous les objets
+`border-bottom` | équivalent de `border` pour les bordures du bas | tous les objets
+`border-left` | équivalent de `border` pour les bordures de gauche | tous les objets
