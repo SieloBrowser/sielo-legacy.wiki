@@ -62,3 +62,12 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 `#tab-icon` pour avoir accès aux propriétés des icônes des onglets.
 
 ![Détails de la barre d'adresse](https://feldrise.com/Sielo/tutos/themes/addressbar-details.jpg)
+`#addressbar-website-icon` l'icône du site web qui se trouve à gauche de la barre d'adresse.
+
+`#addressbar` la barre d'adresse, 
+
+`#addressbar-button-go` le bouton pour charger ce qui se trouve dans la barre d'adresse.
+
+`#addressbar-button-stop` le bouton qui apparaît pour stopper le chargement d'une page.
+
+`#addressbar-button-reload` le bouton qui apparaît pour relancer le chargement d'une page.
