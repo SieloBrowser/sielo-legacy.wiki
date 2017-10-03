@@ -1,4 +1,8 @@
 # Création de thème pour Sielo
+## introduction
+Bienvenue dans ce tutoriel ! Vous allez donc apprendre à créer vos propres themes pour Sielo. Pour information, un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
+Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro :wink:
+
 ## La structure de thèmes
 Un thème est en réalité un dossier qui sera ensuite compressé avec un logiciel spécial (appeler sielo-compiler). Toutefois, pour que votre thème fonctionne correctement, il faut que ce dossier respecte certaines règles : 
  - Un fichier `main.sss` qui contiendra tout le code CSS minimum de votre thème.
@@ -11,7 +15,7 @@ Voilà pour le strict minimum. Mais avec cela votre thème ne pourra pas faire g
 
 ## Les icônes
 Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela c'est très simple, créer votre icône et ajouter la à votre thème en lui donnant le nom correspondant. Par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. 
-Pour vous aider, voici [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentente et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
+Pour vous aider vous avez bien sûr le template, mais aussi [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
 
 Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une, mais vous devrez ajouter ceci au tout début du ficher (en remplacent bien sur les dossiers par les dossiers de vos icônes) : 
 ```
