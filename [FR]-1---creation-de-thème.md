@@ -1,7 +1,7 @@
 # Création de thème pour Sielo
 ## introduction
 Bienvenue dans ce tutoriel ! Vous allez donc apprendre à créer vos propres themes pour Sielo. Pour information, un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
-Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro :wink:
+Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro 
 
 ## La structure de thèmes
 Un thème est en réalité un dossier qui sera ensuite compressé avec un logiciel spécial (appeler sielo-compiler). Toutefois, pour que votre thème fonctionne correctement, il faut que ce dossier respecte certaines règles : 
@@ -61,7 +61,7 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 
 `#tab-icon` pour avoir accès aux propriétés des icônes des onglets.
 
-### la barre d'adresse
+#### la barre d'adresse
 ![Détails de la barre d'adresse](https://feldrise.com/Sielo/tutos/themes/addressbar-details.jpg)
 `#addressbar-website-icon` l'icône du site web qui se trouve à gauche de la barre d'adresse.
 
