@@ -72,3 +72,23 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 `#addressbar-button-stop` le bouton qui apparaît pour stopper le chargement d'une page.
 
 `#addressbar-button-reload` le bouton qui apparaît pour relancer le chargement d'une page.
+
+#### le bouton flottant
+![Détails de la barre d'adresse](https://feldrise.com/Sielo/tutos/themes/floating-button-details.jpg)
+Je ne vais pas détailler chaque bouton. Vous pouvez bien sûr là aussi modifier de nombreuses choses : la taille de l'icône, l'icône elle même, l'angle des bords, l'espace entre chaque bouton (individuellement) et même le fond derrière l'icône. Et vous pouvez aussi appliquer des modifications lors du clique sur le bouton. Voici l'exemple de code pour un des boutons de la photo, bien sûr ce n'est qu'un exemple.
+``` css
+#fbutton-back
+{
+    sproperty-icon: url(images/back.png);
+    sproperty-iconSize: 24px;
+    border-radius: 2px;
+    margin: 3px;
+    background-color: rgb(63, 63, 255);
+}
+ 
+#fbutton-back:pressed
+{
+    background-color: rgb(39, 39, 231);
+}
+```
+Je rappel que les propriétés utilisées ici ne sont pas les seules qui peuvent être appliqués.
