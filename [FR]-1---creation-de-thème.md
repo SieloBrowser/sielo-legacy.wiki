@@ -75,6 +75,7 @@ Il y a de nombreux éléments personnalisable dans Sielo :
 
 #### le bouton flottant
 ![Détails de la barre d'adresse](https://feldrise.com/Sielo/tutos/themes/floating-button-details.jpg)
+
 Je ne vais pas détailler chaque bouton. Vous pouvez bien sûr là aussi modifier de nombreuses choses : la taille de l'icône, l'icône elle même, l'angle des bords, l'espace entre chaque bouton (individuellement) et même le fond derrière l'icône. Et vous pouvez aussi appliquer des modifications lors du clique sur le bouton. Voici l'exemple de code pour un des boutons de la photo, bien sûr ce n'est qu'un exemple.
 ``` css
 #fbutton-back
