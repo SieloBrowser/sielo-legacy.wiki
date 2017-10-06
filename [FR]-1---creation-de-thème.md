@@ -1,10 +1,11 @@
 # Création de thème pour Sielo
 ## introduction
-Bienvenue dans ce tutoriel ! Vous allez donc apprendre à créer vos propres themes pour Sielo. Pour information, un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
-Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro 
+Bienvenue dans ce tutoriel ! Vous allez ici apprendre à créer vos propres themes pour Sielo.
+Pour rappel un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
+Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro.
 
 ## La structure de thèmes
-Un thème est en réalité un dossier qui sera ensuite compressé avec un logiciel spécial (appeler sielo-compiler). Toutefois, pour que votre thème fonctionne correctement, il faut que ce dossier respecte certaines règles : 
+Un thème est en réalité un dossier qui sera ensuite compressé avec un logiciel spécial (appeler sielo-compiler et bientôt directement intégré à Sielo). Toutefois, pour que votre thème fonctionne correctement il faut que ce dossier respecte certaines règles : 
  - Un fichier `main.sss` qui contiendra tout le code CSS minimum de votre thème.
  - Un fichier `theme.info` qui contiendra les infos du thème (nom, description, etc.).
  - Un fichier `theme.png` qui sera le logo de votre thème.
@@ -14,10 +15,12 @@ Voilà pour le strict minimum. Mais avec cela votre thème ne pourra pas faire g
  - Des fichiers `linux.sss`, `mac.sss` et `windows.sss` si vous voulez ajouter des choses spécifiques aux systèmes d'exploitation à vos thèmes.
 
 ## Les icônes
-Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela c'est très simple, créer votre icône et ajouter la à votre thème en lui donnant le nom correspondant. Par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. 
+Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela créer votre icône et ajouter le à votre thème en lui donnant le nom correspondant dans le dossier du thème. On préférera généralement tous les réunir dans un dossier `images` ou même `icons`. 
+Par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. 
 Pour vous aider vous avez bien sûr le template, mais aussi [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
 
-Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une, mais vous devrez ajouter ceci au tout début du ficher (en remplacent bien sur les dossiers par les dossiers de vos icônes) : 
+Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une.
+Commencer par ajouter ceci au tout début du ficher `theme.index` (en remplacent bien sur les dossiers par les dossiers de vos icônes) : 
 ```
 [Icon Theme]
 Name=nom_du_theme
@@ -93,3 +96,5 @@ Je ne vais pas détailler chaque bouton. Vous pouvez bien sûr là aussi modifie
 }
 ```
 Je rappel que les propriétés utilisées ici ne sont pas les seules qui peuvent être appliqués.
+
+## Finalisation et distribution du thème
