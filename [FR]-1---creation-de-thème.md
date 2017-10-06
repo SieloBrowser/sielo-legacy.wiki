@@ -2,6 +2,7 @@
 ## introduction
 Bienvenue dans ce tutoriel ! Vous allez ici apprendre à créer vos propres themes pour Sielo.
 Pour rappel un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
+
 Pour vous faciliter la tâche, j'ai créé un template. Je vous conseil très vivement de partir de [cet template](https://feldrise.com/Sielo/Themes/sielo_default.zip) et de le modifier selon vos besoins pour créer vos thèmes, mais vous pouvez tout aussi bien partir de zéro.
 
 ## La structure de thèmes
@@ -17,6 +18,7 @@ Voilà pour le strict minimum. Mais avec cela votre thème ne pourra pas faire g
 ## Les icônes
 Une particularité des thèmes de Sielo est que même les icônes peuvent être modifiés. Pour cela créer votre icône et ajouter le à votre thème en lui donnant le nom correspondant dans le dossier du thème. On préférera généralement tous les réunir dans un dossier `images` ou même `icons`. 
 Par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks.png` et l'icône pour ajouter un favori s'appellera *toujours* `add-bookmark.png`. 
+
 Pour vous aider vous avez bien sûr le template, mais aussi [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
 
 Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une.
