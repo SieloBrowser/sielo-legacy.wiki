@@ -21,8 +21,8 @@ Par exemple l'icône pour afficher les favoris s'appellera *toujours* `bookmarks
 
 Pour vous aider vous avez bien sûr le template, mais aussi [toutes les icônes du thème par défaut](https://feldrise.com/Sielo/default-icons.zip) et leur nom correspondant. Pour éviter les problèmes et pour vous faciliter la tâche, il est recommandé que toutes ces icônes soit présentent et que vous remplaciez les icônes que vous souhaitez personnaliser par les votre.
 
-Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `theme.index`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une.
-Commencer par ajouter ceci au tout début du ficher `theme.index` (en remplacent bien sur les dossiers par les dossiers de vos icônes) : 
+Une fois les icônes mises comme vous le souhaitez, vous devrez les référencer dans le fichier `index.theme`. Je vous rassure tout de suite, vous n'aurez pas à les référencer une par une.
+Commencer par ajouter ceci au tout début du ficher `index.theme` (en remplacent bien sur les dossiers par les dossiers de vos icônes) : 
 ```
 [Icon Theme]
 Name=nom_du_theme
