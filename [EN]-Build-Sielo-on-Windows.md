@@ -4,7 +4,7 @@ First you **must** have install Microsoft Visual C++ 2015 or Microsoft Visual C+
 This guide will show you how to build Sielo with QtCreator and CLion since Sielo was made with CLion using Qt.
 
 ## QtCreator
-First, you should open the project. You can go to `File -> Open file or project` and select `CMakeList.txt` **in the root** (not the one in the `Core` folder).
+First, you should open the project. You can go to `File -> Open file or project` and select `CMakeList.txt` **in the root** (not the one in the `Core` folder). Also, change `x64` to `x86` if you want to compile in 32bit instead of 64bit.
 
 Now you must open `CMakeList.txt` and `Core/CMakeList.txt`. Just comment (by adding a `#` at the begining of the line) lines like `set (CMAKE_PREFIX_PATH "...")`.
 
