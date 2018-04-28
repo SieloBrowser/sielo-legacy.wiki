@@ -12,7 +12,7 @@ Un thème est en réalité un dossier qui sera ensuite compressé avec un logici
  - Un fichier `theme.png` qui sera le logo de votre thème.
 Voilà pour le strict minimum. Mais avec cela votre thème ne pourra pas faire grand chose. C'est pour ça que plusieurs choses peuvent être aussi ajouter : 
  - Les icônes du thème, généralement mises dans un dossier `images`. 
- - Un fichier `index.theme` qui servira à référencer vos icônes pour indiquer à Sielo qu'ils existent. **Se fichier est obligatoire si vous voulez faire fonctionner vos icônes !**
+ - Un fichier `index.theme` qui servira à référencer vos icônes pour indiquer à Sielo qu'ils existent. **Ce fichier est obligatoire si vous voulez faire fonctionner vos icônes !**
  - Des fichiers `linux.sss`, `mac.sss` et `windows.sss` si vous voulez ajouter des choses spécifiques aux systèmes d'exploitation à vos thèmes.
 
 ## Les icônes
