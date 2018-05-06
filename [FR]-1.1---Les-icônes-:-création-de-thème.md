@@ -1,0 +1,23 @@
+# Création de thème : les icônes
+
+La chose la plus évidente que permet les thèmes, c'est la possibilité d'avoir ses propres icônes. Il existe deux manières de faire, soit en aillant des icônes pour le thème quand il est "claire" et leur variante quand le thème est "sombre", soit en aillant une seul fois les icônes ignorant si le thème est sombre ou foncé.
+
+## Les différentes approches
+### L'approche "foncé/claire"
+
+Si votre thème supporte la possibilité de laisser l'utilisateur choisir ses couleurs, il peut être intéressant de modifier les icônes si elles sont affichés sur un fond sombre ou sur un fond clair. Pour cela c'est très simple, vous devrez avoir à **à la racine de votre thème** deux dossiers : 
+
+ - un dossier `light` ou vous mettrez les icônes qui s'affichent sur *fond clair*,
+ - un dossier `dark` ou vous mettrez les icônes qui s'affichent sur *fond sombre*.
+
+Vous devrez ainsi avoir un fichier `index.theme` **dans chacun de ces deux dossiers**.
+
+### L'approche classique
+
+Vous pouvez aussi n'avoir qu'un seul jeu d'icônes pour tous le thème. Dans ce cas, vous êtes libre de les mettre où vous souhaitez, mais le fichier `index.theme` **devra se trouver à la racine du thème**.
+
+## Le fichier `index.theme`
+
+C'est le fichier qui indiquera à Sielo où chercher vos icônes. 
+
+## Liste des icônes
