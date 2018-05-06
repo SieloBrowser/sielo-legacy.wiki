@@ -39,3 +39,8 @@ Directories=images/edit,images/other,images/preferences,images/tabs,images/title
 *Le chemin indiqué dans `Directories` commence la où se trouve le fichier `index.theme`.*
 
 ## Liste des icônes
+
+Nom de l'icône | Icône
+-------------- | -----
+add-bookmark.png | ![add-bookmark.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/add-bookmark.png)
+back.png | ![back.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/back.png)
