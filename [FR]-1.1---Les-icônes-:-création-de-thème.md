@@ -18,6 +18,24 @@ Vous pouvez aussi n'avoir qu'un seul jeu d'icônes pour tous le thème. Dans ce 
 
 ## Le fichier `index.theme`
 
-C'est le fichier qui indiquera à Sielo où chercher vos icônes. 
+C'est le fichier qui indiquera à Sielo où chercher vos icônes. Il devra obligatoirement commencer comme ceci : 
+
+```
+[Icon Theme]
+Name=...
+Comment=...
+Directories=...
+```
+
+Par exemple, pour le thème [firefox-light](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/firefox-like-light/) le fichier commence comme ceci : 
+
+```
+[Icon Theme]
+Name=Firefox
+Comment=FF like theme
+Directories=images/edit,images/other,images/preferences,images/tabs,images/titlebar
+```
+
+*Le chemin indiqué dans `Directories` commence la où se trouve le fichier `index.theme`.*
 
 ## Liste des icônes
