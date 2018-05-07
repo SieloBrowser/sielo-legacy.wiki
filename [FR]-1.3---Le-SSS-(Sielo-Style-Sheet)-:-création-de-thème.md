@@ -36,7 +36,18 @@ Sous contrôle | Description
 ::down-arrow | La flèche vers le bas d'un `QComboBox` ou d'une `QScrollBar`
 ::down-button | Le bouton en bas d'une `QScrollBar`
 ::indicator | L'indicateur d'une `QCheckBox`, `QRadioButton` ou un item de `QMenu` cochable
-... | ... 
+::handle | La poignée d'une `QScrollBar`
+::icon | Icône dans un `QMenu`
+::item | Élément dans un `QMenu`
+::left-arrow | Flèche vers la gauche d'une `QScrollBar`
+::menu-arrow | Flèche de menu d'un bouton avec un menu 
+::menu-button | Bouton de menu d'un bouton avec un menu
+::menu-indicator | Indicateur de menu d'un bouton avec un menu
+::right-arrow | Flèche vers la droite d'une `QScrollBar`
+::scroller | Scroller d'un `QMenu`
+::separator | Separation dans un `QMenu`
+::tab | Les onglets des espaces d'onglets
+::title | Le titre d'une `QGroupBox`
 
 ### Liste des propriétés (anglais) 
 La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
