@@ -24,6 +24,22 @@ QDialog QPushButton {
 } 
 ```
 
+### Liste des sous contrôles 
+Il est possible d'accéder à un "sous élément" d'un objet en faisant `#object::sous-contrôle`. Voici la liste des sous contrôles disponibles : 
+
+Sous contrôle | Description 
+------------- | -----------
+::add-line | Le bouton pour ajouter une ligne d'une `QScrollArea`
+::add-page | La surface entre la poignée et le `add-line` d'un `QScrollArea`
+::branch | L'indicateur de branche d'un `QTreeView`
+::chuck | Le "chuck" d'une QProgressBar
+::down-arrow | La flèche vers le bas d'un `QComboBox` ou d'une `QScrollBar`
+::down-button | Le bouton en bas d'une `QScrollBar`
+::indicator | L'indicateur d'une `QCheckBox`, `QRadioButton` ou un item de `QMenu` cochable
+
+### Liste des propriétés (anglais) 
+La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
+
 ## Objets de Sielo
 
 ## Objets de Qt
