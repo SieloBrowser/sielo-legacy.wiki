@@ -40,6 +40,8 @@ Directories=images/edit,images/other,images/preferences,images/tabs,images/title
 
 ## Liste des icônes
 
+Dans le dossier racine de votre thème, il vous faut mettre des images qui correspondront aux parties ud bouton flottant :
+
 Nom de l'icône | Icône
 -------------- | -----
 add-bookmark.png | ![add-bookmark.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/add-bookmark.png)
