@@ -4,7 +4,7 @@ Pour créer des thèmes complets, Sielo permet de modifier l'interface grâce à
 
 ## Syntaxe
 ### Choisir l'élément à personnaliser 
-Vous pouvez choisir de personnaliser un élément grâce à *son identifiant* ou *le nom de sa classe C++*. Par exemple, pour personnaliser les boutons de la classe `QPushButton` et la barre d'adresse qui a pour identifiant addressbar` on fera 
+Vous pouvez choisir de personnaliser un élément grâce à *son identifiant* ou *le nom de sa classe C++*. Par exemple, pour personnaliser les boutons de la classe `QPushButton` et la barre d'adresse qui a pour identifiant `addressbar` on fera 
 
 ```css
 QPushButton {
