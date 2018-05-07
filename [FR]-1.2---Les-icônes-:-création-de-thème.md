@@ -40,7 +40,7 @@ Directories=images/edit,images/other,images/preferences,images/tabs,images/title
 
 ## Liste des icônes
 
-Les images utilisés dans la suite de cette partie sont les images du thème par défaut.
+Les images utilisés dans la suite de cette partie sont les images du thème par défaut. Les dossiers cités ci dessous ne sont pas fixés mais ce sont ceux utilisés par le thème par défaut (et la plupart des thèmes jusqu'à maintenant), ils sont bien sur configurable dans le `index.theme`.
 
 Dans le dossier racine de votre thème, il vous faut mettre des images qui correspondront aux parties du bouton flottant :
 
