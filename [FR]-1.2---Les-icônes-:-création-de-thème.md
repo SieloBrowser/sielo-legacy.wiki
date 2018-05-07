@@ -40,7 +40,9 @@ Directories=images/edit,images/other,images/preferences,images/tabs,images/title
 
 ## Liste des icônes
 
-Dans le dossier racine de votre thème, il vous faut mettre des images qui correspondront aux parties ud bouton flottant :
+Les images utilisés dans la suite de cette partie sont les images du thème par défaut.
+
+Dans le dossier racine de votre thème, il vous faut mettre des images qui correspondront aux parties du bouton flottant :
 
 Nom de l'icône | Icône
 -------------- | -----
@@ -53,3 +55,16 @@ new-tab.png | ![new-tab.png](https://github.com/SieloBrowser/SieloBrowser/blob/m
 new-window.png | ![new-window.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/new-window.png)
 next.png | ![next.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/next.png)
 view-bookmarks.png | ![view-bookmarks.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/view-bookmarks.png)
+
+Dans le dossier edit il vous faudra mettre les images correspondant aux commandes pour éditer (copier, coller ...) : 
+
+Nom de l'icône | Icône
+-------------- | -----
+edit-clear.png | ![edit-clear.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-clear.png)
+edit-copy.png | ![edit-copy.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-copy.png)
+edit-cut.png | ![edit-cut.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-cut.png)
+edit-delete.png | ![edit-delete.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-delete.png)
+edit-past.png | ![edit-past.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-past.png)
+edit-redo.png | ![edit-redo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-redo.png)
+edit-select-all.png | ![edit-select-all.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-select-all.png)
+edit-undo.png | ![edit-undo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-undo.png)
