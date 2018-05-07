@@ -22,6 +22,7 @@ Il est aussi possible de ne personnaliser que les éléments enfants d'autres é
 QDialog QPushButton {
     /* Personnalisation des boutons des dialogues */
 } 
+```
 
 ## objets de Sielo
 
