@@ -49,6 +49,9 @@ Sous contrôle | Description
 ::tab | Les onglets des espaces d'onglets
 ::title | Le titre d'une `QGroupBox`
 
+### List des pseudos états 
+La liste des pseudos états peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-pseudo-states). 
+
 ### Liste des propriétés (anglais) 
 La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
 
