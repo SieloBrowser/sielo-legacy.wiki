@@ -73,6 +73,9 @@ Dans le dossier `other` il y vous faudra mettre toutes les images autres :
 
 Nom de l'icône | Icône
 -------------- | -----
-aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
-aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
-aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
+aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/aboutsielo.png)
+add-bookmark.png | ![add-bookmark.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/add-bookmark.png)
+arrow-down.png | ![arrow-down.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-down.png)
+arrow-down.png | ![arrow-down.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-down.png)
+arrow-down.png | ![arrow-down.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-down.png)
+arrow-down.png | ![arrow-down.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-down.png)
