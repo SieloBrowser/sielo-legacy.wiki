@@ -56,7 +56,7 @@ new-window.png | ![new-window.png](https://github.com/SieloBrowser/SieloBrowser/
 next.png | ![next.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/next.png)
 view-bookmarks.png | ![view-bookmarks.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/view-bookmarks.png)
 
-Dans le dossier edit il vous faudra mettre les images correspondant aux commandes pour éditer (copier, coller ...) : 
+Dans le dossier `edit` il vous faudra mettre les images correspondant aux commandes pour éditer (copier, coller ...) : 
 
 Nom de l'icône | Icône
 -------------- | -----
@@ -68,3 +68,11 @@ edit-past.png | ![edit-past.png](https://github.com/SieloBrowser/SieloBrowser/bl
 edit-redo.png | ![edit-redo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-redo.png)
 edit-select-all.png | ![edit-select-all.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-select-all.png)
 edit-undo.png | ![edit-undo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/edit-undo.png)
+
+Dans le dossier `other` il y vous faudra mettre toutes les images autres : 
+
+Nom de l'icône | Icône
+-------------- | -----
+aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
+aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
+aboutsielo.png | ![aboutsielo.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/edit/aboutsielo.png)
