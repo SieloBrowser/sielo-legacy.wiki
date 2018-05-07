@@ -1,4 +1,14 @@
 # Création de thème pour Sielo
+## Introduction 
+Bienvenue dans le wiki ! Sielo est un navigateur qui se veut très personnalisable. Ce wiki contient toutes les ressources nécessaires pour créer un thème. 
+
+Un thème peut être réalisé de plusieurs manières : 
+
+- Un thème simple avec uniquement une modification des icônes. 
+- Un thème qui part du template de base ou vous pourrez apporter des modifications. 
+- Un thème qui part de rien. 
+
+# Vieille partie
 ## introduction
 Bienvenue dans ce tutoriel ! Vous allez ici apprendre à créer vos propres themes pour Sielo.
 Pour rappel un thème permet de modifier non seulement le bouton flottant, mais aussi l'interface complète que ce soit les icônes ou les forme des onglets, en passant par les couleurs.
