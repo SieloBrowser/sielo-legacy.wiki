@@ -46,5 +46,8 @@ add-bookmark.png | ![add-bookmark.png](https://github.com/SieloBrowser/SieloBrow
 back.png | ![back.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/back.png)
 history.png | ![history.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/history.png)
 home.png | ![home.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/home.png)
-home.png | ![home.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/icon.png)
-
+icon.png | ![icon.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/icon.png)
+new-tab.png | ![new-tab.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/new-tab.png)
+new-window.png | ![new-window.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/new-window.png)
+next.png | ![next.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/next.png)
+view-bookmarks.png | ![view-bookmarks.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/view-bookmarks.png)
