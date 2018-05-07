@@ -36,6 +36,7 @@ Sous contrôle | Description
 ::down-arrow | La flèche vers le bas d'un `QComboBox` ou d'une `QScrollBar`
 ::down-button | Le bouton en bas d'une `QScrollBar`
 ::indicator | L'indicateur d'une `QCheckBox`, `QRadioButton` ou un item de `QMenu` cochable
+... | ... 
 
 ### Liste des propriétés (anglais) 
 La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
