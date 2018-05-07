@@ -79,3 +79,5 @@ arrow-down.png | ![arrow-down.png](https://github.com/SieloBrowser/SieloBrowser/
 arrow-left.png | ![arrow-left.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-left.png)
 arrow-right.png | ![arrow-right.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-right.png)
 arrow-up.png | ![arrow-up.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/arrow-up.png)
+audiocapture.png | ![audiocapture.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/audiocapture.png)
+bookmarks.png | ![bookmarks.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/other/bookmarks.png)
