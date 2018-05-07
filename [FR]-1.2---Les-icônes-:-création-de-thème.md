@@ -44,3 +44,7 @@ Nom de l'icône | Icône
 -------------- | -----
 add-bookmark.png | ![add-bookmark.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/add-bookmark.png)
 back.png | ![back.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/back.png)
+history.png | ![history.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/history.png)
+home.png | ![home.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/home.png)
+home.png | ![home.png](https://github.com/SieloBrowser/SieloBrowser/blob/master/data/themes/sielo-default/light/icon.png)
+
