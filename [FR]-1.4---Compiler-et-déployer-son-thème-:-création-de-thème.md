@@ -15,4 +15,7 @@ Pour l'instant, on est toujours obligé de passer par un terminale (la console).
 
 Si vous avez bien fait ce qu'il faut avec le compilateur, vous devriez pouvoir faire `sielo-compiler compile theme (path to the theme folder) (name of the theme)` sans problème. **L'ordre des arguments doit absolument être respecté !**
 
-> Comme vous pouvez le voir, on s'en fiche de où est lancé la commande temps qu'on donne les bon chemin. Toutefois le fichier thème sera créé dans le dossier à partir du quel on lance la commande. 
+> Comme vous pouvez le voir, on s'en fiche de où est lancé la commande temps qu'on donne les bon chemin. Toutefois le fichier thème sera créé dans le dossier à partir du quel on lance la commande.
+
+## Déployer votre thème
+En ce moment où j'écris ces lignes, une gallerie de thème est en cours de création. Bien sûr vous pouvez simplement distribuer le fichier créé à n'importe qui, il n'aura qu'à l'ajouter à Sielo en faisant "Add Thème" dans ses préférences et en choisissant votre fichier. Je vous invite aussi à me contacter soit par mail (admin@feldrise.com) ou sur [le Discord de Sielo](https://discord.gg/7MVvDaS). Vous pouvez bien sur créer un repository sur GitHub qui pourrait être intégré à l'organisation. 
