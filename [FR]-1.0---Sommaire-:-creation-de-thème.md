@@ -30,4 +30,5 @@ Vous n'aurez plus qu'à rajouter les fichiers obligatoire ([voire la page struct
 
 - [La structure](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.1---La-structure-:-cr%C3%A9ation-de-th%C3%Aime) 
 - [Les icônes](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.2---Les-ic%C3%B4nes-:-cr%C3%A9ation-de-th%C3%A8me) 
-- [Le SSS (Sielo Style Sheet)](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.3---Le-SSS-(Sielo-Style-Sheet)-:-cr%C3%A9ation-de-th%C3%Aime) 
+- [Le SSS (Sielo Style Sheet)](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.3---Le-SSS-(Sielo-Style-Sheet)-:-cr%C3%A9ation-de-th%C3%Aime)
+- [Compiler et déployer son thème](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.4---Compiler-et-déployer-son-thème-:-création-de-thème) 
