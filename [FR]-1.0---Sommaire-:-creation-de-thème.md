@@ -15,6 +15,17 @@ Pour ça, aucun pré-requis, excepté une connaissance plus ou moins avancé du 
 
 > En fonction de ce que vous choisissez, vous devrez donc lire différentes pages.
 
+## Tester son thème pour voir le résultat. 
+Pour pouvoir voir les résultats de votre thème tout en le développant, vous devrez créer un dossier avec le nom de votre thème dans le dossier de thème de Sielo.
+
+- Sur Windows c'est `C:\User\*username*\AppData\Roaming\Feldrise\Sielo\themes\*votre_theme*`
+- Sur Linux c'est `/home/*username*/.local/share/Feldrise/Sielo/themes/*votre_theme`
+- Sur macOS c'est ``
+
+Vous n'aurez plus qu'à rajouter les fichiers obligatoire ([voire la page structure](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.1---La-structure-:-cr%C3%A9ation-de-th%C3%Aime)) pour avoir votre thème dans la liste des thèmes de Sielo. 
+
+> Il n'y a pas besoin de changer de thème pour voir les changements appliqués, il vous suffit juste d'appuyer sur "Apply" pour que les modifications soient prises en compte. 
+
 ## Sommaire 
 
 - [La structure](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.1---La-structure-:-cr%C3%A9ation-de-th%C3%Aime) 
