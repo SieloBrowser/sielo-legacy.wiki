@@ -92,7 +92,13 @@ Objet | Comment le styliser
 `navigation-button-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour ajouter un favoris de la barre d'outil.
 `navigation-button-view-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour voir l'historique de la barre d'outil.
 `#search-toolbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil où sont faites les recherches sur les pages web. Les boutons sont du type `QPushButton`.
-`updater-dialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Dialog apparaissant lors d'une mise à jour de Sielo, la barre de progression est du type `QProgressBar`
+`#title-bar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre de titre de Sielo **sur Windows**. Les boutons enfants sont du type `QToolButton`
+`#titlebar-button-close` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour fermer la fenêtre.
+`#titlebar-button-minimize` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour minimiser la fenêtre.
+`#titlebar-button-maximize` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour maximiser la fenêtre.
+`#titlebar-reverse-maximize` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour rendre à la fenêtre sa taille normal.
+`#titlebar-title` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Titre de la fenêtre.
+`#updater-dialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Dialog apparaissant lors d'une mise à jour de Sielo, la barre de progression est du type `QProgressBar`
 `#vertical-splitter` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Partie vertical des espaces d'onglets.
 `#web-inspector` | Correspond à l'inspécteur web.
 `#webtab` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Correspond aux onglets (la page web ainsi que la barre d'adresse)
