@@ -60,6 +60,6 @@ La liste des propriétés peut être trouvée sur [cette page (en anglais)](http
 ## Objets de Sielo
 
 ## Objets de Qt
-Sielo utilise Qt et donc une variété d'objet propre à ce framework. Vous pouvez donc trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-examples.html) un grand nombre d'élément personnalisable. 
+Sielo utilise Qt et donc une variété d'objet propre à ce framework. Vous pouvez donc trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'élément personnalisable. 
 
 > Il est toutefois important de noter que Sielo ne les utilise pas tous, et certain sont hérité. 
