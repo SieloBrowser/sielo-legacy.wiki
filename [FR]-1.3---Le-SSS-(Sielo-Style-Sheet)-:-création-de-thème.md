@@ -60,8 +60,27 @@ La liste des propriétés peut être trouvée sur [cette page (en anglais)](http
 ## Objets de Sielo
 Objet | Comment le styliser
 ----- | -------------------
+`#addressbar-completion` | Pop-up affichant les suggestions pour la barre d'adresse.
+`#addressbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'adresse. Les boutons à l'intérieur sont du type `ToolButton`.
+`#addressbar-button-go` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Boutton de la barre d'adresse permettant de charger l'URL ou la rechercher.
+`#addressbar-button-reload` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton de la barre d'adresse permettant de recharger la page.
+`#addressbar-button-stop` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton de la barre d'addresse permettant de stoper le chargement d'une page web.
 `#autofill-manager` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Page dans les preférences permettant de gérer ses mots de passes.
 `#bookmarks-toolbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Correspond à la barre d'outil contenant la barre des favoris. Les favoris de cette barre sont du type `QToolButton`.
+`#button-clear` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton à côté d'une ligne de saisi, généralement dans un dialogue.
+`#exlineedit` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Utilisé pour la saisi d'une recherche notamment.
+`#exlineedit-clearbutton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).Bouton pour effacer le texte saisi.
+`#exlineedit-leftWidget` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Icon à droite de la ligne de saisi, généralement utilisé pour l'icône.
+`#exlineedt-lineedit` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Ligne permettant la saisie.
+`#fbutton-root` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton du milieu au bouton flottant.
+`#fbutton-home` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-new-window` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-new-tab` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-next` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-back` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`#fbutton-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
 `#highlighted-new-tabsspace` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est le carré permettant de pré-visualiser où sera créé un espace d'onglet au drop.
 `#mainwindow` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est la que vous devriez définir la fond d'écran par défaut de votre thème avec `background-image: url(...)`
 `#vertical-splitter` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Partie vertical des espaces d'onglets.
