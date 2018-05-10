@@ -86,11 +86,16 @@ Objet | Comment le styliser
 `#main-menu` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Menu principale de Sielo.
 `#navigationbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil. Ces boutons sont du type `QToolButton`.
 `#navigation-button-back` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton retour de la barre d'outil.
-`navigation-button-forward` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton suivant de la barre d'outil.
-`navigation-button-home` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour aller sur la page d'accueil de la barre d'outil.
-`navigation-button-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour afficher les favoris de la barre d'outil.
-`navigation-button-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour ajouter un favoris de la barre d'outil.
-`navigation-button-view-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour voir l'historique de la barre d'outil.
+`#navigation-button-forward` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton suivant de la barre d'outil.
+`#navigation-button-home` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour aller sur la page d'accueil de la barre d'outil.
+`#navigation-button-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour afficher les favoris de la barre d'outil.
+`#navigation-button-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour ajouter un favoris de la barre d'outil.
+`#navigation-button-view-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour voir l'historique de la barre d'outil.
+`#preferences-dialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Popup de préférences.
+`#preferences-list` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Liste des pages dans le dialog de préférences.
+`#preferences-title` | Nom de la page active dans les préférences (affiché en haut).
+`#preferences-pages` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Zone où sont rendu les différentes pages des préférences.
+`#preferences-line` | Lignes présentent en haut et en bas du dialogue des préférences. On peut en personnaliser la couleur grâce à la propriété `background-color: #000000`.
 `#search-toolbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil où sont faites les recherches sur les pages web. Les boutons sont du type `QPushButton`.
 `#title-bar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre de titre de Sielo **sur Windows**. Les boutons enfants sont du type `QToolButton`
 `#titlebar-button-close` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour fermer la fenêtre.
