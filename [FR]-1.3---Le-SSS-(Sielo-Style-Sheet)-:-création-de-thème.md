@@ -58,6 +58,16 @@ La liste des pseudos états peut être trouvée sur [cette page (en anglais)](ht
 La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
 
 ## Objets de Sielo
+Objet | Comment le styliser
+----- | -------------------
+#autofill-manager | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Page dans les preférences permettant de gérer ses mots de passes.
+#bookmarks-toolbar | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Correspond à la barre d'outil contenant la barre des favoris. Les favoris de cette barre sont du type `QToolButton`.
+#highlighted-new-tabsspace | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est le carré permettant de pré-visualiser où sera créé un espace d'onglet au drop.
+#mainwindow | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est la que vous devriez définir la fond d'écran par défaut de votre thème avec `background-image: url(...)`
+#vertical-splitter | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Partie vertical des espaces d'onglets.
+#web-inspector | Correspond à l'inspécteur web.
+#webtab | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Correspond aux onglets (la page web ainsi que la barre d'adresse)
+#webtab-container | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). QSplitter contenant le `#webtab`.
 
 ## Objets de Qt
 Sielo utilise Qt et donc une variété d'objet propre à ce framework. Vous pouvez donc trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'élément personnalisable. 
