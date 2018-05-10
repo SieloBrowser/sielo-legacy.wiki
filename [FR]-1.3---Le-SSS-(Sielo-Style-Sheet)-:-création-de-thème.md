@@ -121,6 +121,16 @@ Objet | Comment le styliser
 `#webtab-container` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). QSplitter contenant le `#webtab`.
 
 ## Objets de Qt
+Objet | Comment le styliser
+----- | -------------------
+`QDialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les pop-up de Sielo (page de préférences, historiques, etc.)
+`QListView` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les listes dans Sielo.
+`QListWidget` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les listes dans Sielo.
+`QMenu` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les menus de Sielo.
+`QPushButton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente la majorité des boutons présent dans Sielo.
+`QTabbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
+`QToolButton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les boutons dans les barres d'outils généralement.
+
 Sielo utilise Qt et donc une variété d'objet propre à ce framework. Vous pouvez donc trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'élément personnalisable. 
 
 > Il est toutefois important de noter que Sielo ne les utilise pas tous, et certain sont hérité. 
