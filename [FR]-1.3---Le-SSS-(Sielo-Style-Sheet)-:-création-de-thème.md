@@ -60,8 +60,8 @@ La liste des propriétés peut être trouvée sur [cette page (en anglais)](http
 ## Objets de Sielo
 Objet | Comment le styliser
 ----- | -------------------
+`#addressbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'adresse. Les boutons à l'intérieur sont du type `QToolButton`. Lorsque l'utilisateur utilise les bars d'outils plutôt que le bouton flottant, la barre d'adresse est enfant de `#navigationbar`.
 `#addressbar-completion` | Pop-up affichant les suggestions pour la barre d'adresse.
-`#addressbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'adresse. Les boutons à l'intérieur sont du type `ToolButton`.
 `#addressbar-button-go` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Boutton de la barre d'adresse permettant de charger l'URL ou la rechercher.
 `#addressbar-button-reload` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton de la barre d'adresse permettant de recharger la page.
 `#addressbar-button-stop` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton de la barre d'addresse permettant de stoper le chargement d'une page web.
@@ -83,6 +83,16 @@ Objet | Comment le styliser
 `#fbutton-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
 `#highlighted-new-tabsspace` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est le carré permettant de pré-visualiser où sera créé un espace d'onglet au drop.
 `#mainwindow` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est la que vous devriez définir la fond d'écran par défaut de votre thème avec `background-image: url(...)`
+`#main-menu` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Menu principale de Sielo.
+`#navigationbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil. Ces boutons sont du type `QToolButton`.
+`#navigation-button-back` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton retour de la barre d'outil.
+`navigation-button-forward` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton suivant de la barre d'outil.
+`navigation-button-home` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour aller sur la page d'accueil de la barre d'outil.
+`navigation-button-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour afficher les favoris de la barre d'outil.
+`navigation-button-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour ajouter un favoris de la barre d'outil.
+`navigation-button-view-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour voir l'historique de la barre d'outil.
+`#search-toolbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil où sont faites les recherches sur les pages web. Les boutons sont du type `QPushButton`.
+`updater-dialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Dialog apparaissant lors d'une mise à jour de Sielo, la barre de progression est du type `QProgressBar`
 `#vertical-splitter` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Partie vertical des espaces d'onglets.
 `#web-inspector` | Correspond à l'inspécteur web.
 `#webtab` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Correspond aux onglets (la page web ainsi que la barre d'adresse)
