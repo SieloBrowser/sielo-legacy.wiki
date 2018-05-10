@@ -91,12 +91,23 @@ Objet | Comment le styliser
 `#navigation-button-view-bookmarks` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour afficher les favoris de la barre d'outil.
 `#navigation-button-add-bookmark` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour ajouter un favoris de la barre d'outil.
 `#navigation-button-view-history` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour voir l'historique de la barre d'outil.
+`#pinnedtabbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'onglets des onglets pin.
 `#preferences-dialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Popup de préférences.
 `#preferences-list` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Liste des pages dans le dialog de préférences.
 `#preferences-title` | Nom de la page active dans les préférences (affiché en haut).
 `#preferences-pages` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Zone où sont rendu les différentes pages des préférences.
 `#preferences-line` | Lignes présentent en haut et en bas du dialogue des préférences. On peut en personnaliser la couleur grâce à la propriété `background-color: #000000`.
 `#search-toolbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre d'outil où sont faites les recherches sur les pages web. Les boutons sont du type `QPushButton`.
+`#tabs-closebutton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour fermer un onglet.
+`#tab-icon` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Icone dans un onglet.
+`#tabbarwidget` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est la barre d'onglet.
+`#tabbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). C'est la barre d'onglets normaux. **Sielo à une limitation qui rend les deux pixel du bas caché**. Il est donc vivement conseillé d'y ajouter la propriété `margin-bottom: 2px` pour ne pas avoir de surprise.
+`#tabwidget-button-addtab` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton d'ajout d'un nouvelle onglet.
+`#tabwidget-button-closedtabs` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton affichant le menu des onglets fermés.
+`#tabwidget-button-leftscroll` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton utiliser lorsqu'il y a trop d'onglets pour les faire défiler vers la gauche.
+`#tabwidget-button-listtab` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton affichant le menu avec la liste des onglets ouverts.
+`#tabwidget-button-mainmenu` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton affichant le menu principale de Sielo.
+`#tabwidget-button-rightscroll` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton utiliser lorsqu'il y a trop d'onglets pour les faire défiler vers la droite.
 `#title-bar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre de titre de Sielo **sur Windows**. Les boutons enfants sont du type `QToolButton`
 `#titlebar-button-close` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour fermer la fenêtre.
 `#titlebar-button-minimize` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Bouton pour minimiser la fenêtre.
