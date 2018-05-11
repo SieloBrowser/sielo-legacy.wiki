@@ -123,14 +123,23 @@ Objet | Comment le styliser
 ## Objets de Qt
 Objet | Comment le styliser
 ----- | -------------------
-`QDialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les pop-up de Sielo (page de préférences, historiques, etc.)
+`QCheckBox` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les cases à cocher.
+`QComboBox` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les listes déroulantes.
+`QDialog` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les pop-up de Sielo (page de préférences, historiques, etc.).
+`QGroupBox` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les différents groupes de widgets avec un titre dans les préférences (ne pas confondre avec les pages).
+`QLabel` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les textes dans Sielo.
+`QLineEdit` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les lignes de saisie.
 `QListView` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les listes dans Sielo.
 `QListWidget` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les listes dans Sielo.
 `QMenu` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les menus de Sielo.
+`QProgressBar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Barre de progression dans Sielo.
 `QPushButton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente la majorité des boutons présent dans Sielo.
+`QRadioButton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les cases à coché de façon unique.
+`QScrollBar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les barres permettant de bouger une page trop grande.
+`QSplitterHandle` | Représente la "poignée" qui permet de redimenssiner où cacher un espace d'onglet.
 `QTabbar` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model).
 `QToolButton` | Supporte le [box model](http://doc.qt.io/qt-5/stylesheet-customizing.html#box-model). Représente les boutons dans les barres d'outils généralement.
 
-Sielo utilise Qt et donc une variété d'objet propre à ce framework. Vous pouvez donc trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'élément personnalisable. 
+Sielo utilise donc Qt et une variété d'objet propre à ce framework. La majorité des objets utilisé dans Sielo sont ci-dessus mais vous pouvez trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'autre éléments personnalisables. 
 
 > Il est toutefois important de noter que Sielo ne les utilise pas tous, et certain sont hérité. 
