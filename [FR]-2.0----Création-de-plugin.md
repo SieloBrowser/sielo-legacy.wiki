@@ -26,7 +26,7 @@ Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (cl
 ## Et à la fin ?
 C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler. Vous devriez vous retrouver avec un fichier : 
  - MyPlugin.dll - si vous êtes sur Windows
- - MyPlugin.? - si vous êtes sur macOS / OSX
+ - MyPlugin.dynlib - si vous êtes sur macOS / OSX
  - MyPlugin.so - si vous êtes sur Linux
 
 Ensuite, vous n'avez plus qu'à le distribuer ! Si vous le souhaitez, vous pouvez même nous [le soumettre](mailto:admin@feldrise.com) pour qu'il soit présenter sur [notre site](http://feldrise.com) ou même peut-être intégré dans les plugins par défaut !
