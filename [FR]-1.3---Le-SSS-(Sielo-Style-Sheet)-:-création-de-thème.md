@@ -54,7 +54,7 @@ Sous contrôle | Description
 ### List des pseudos états 
 La liste des pseudos états peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-pseudo-states). 
 
-### Liste des propriétés (anglais) 
+### Liste des propriétés
 La liste des propriétés peut être trouvée sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-properties). 
 
 ## Objets de Sielo
@@ -143,3 +143,22 @@ Objet | Comment le styliser
 Sielo utilise donc Qt et une variété d'objet propre à ce framework. La majorité des objets utilisé dans Sielo sont ci-dessus mais vous pouvez trouver sur [cette page (en anglais)](http://doc.qt.io/qt-5/stylesheet-reference.html#list-of-stylable-widgets) un grand nombre d'autre éléments personnalisables. 
 
 > Il est toutefois important de noter que Sielo ne les utilise pas tous, et certain sont hérité. 
+
+## Quelques particularités 
+Le SSS permet aussi des choses que le CSS ne permet pas. Il existe notament des variable uniques à Sielo : 
+
+variable | valeur 
+-------- | ------
+$ulighness | Indique si le thème est en version sombre où foncé (vaut soit `dark` soit `light`).
+
+Sielo permet aussi d'utiliser certaines fonctions : 
+
+#### la fonction `scolor(nom, variance, alpha)`
+Cette fonction permet de récupupérer les couleurs définis par l'utilisateurs dans les paramètres. Nom doit être replacé par : 
+
+ - "main" : couleur principale 
+ - "second" : couleur secondaire
+ - "accent" : couleur d'accentuation 
+ - "text" : couleur du texte.
+
+La variance permet d'obtenir une couleur plus claire ou plus sombre. Elle est soit "dark" ou "light", soit "normal". Et enfin, l'alpha s'utilise normalement et est compris entre 0 et 255. Seul le nom est obligatoire, si vous ne précisez rien la variance sera "normal" et l'alpha a 255.
