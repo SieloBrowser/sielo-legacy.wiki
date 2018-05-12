@@ -21,7 +21,7 @@ Sielo averti tous les plugins lorsque :
  - une fenêtre est créée - Sielo donne alors au plugin un pointeur sur la fenêtre
  - la page web veut charger quelque chose - Sielo donne alors au plugin un pointeur sur la page en question, l'URL qui va être chargée, et quelques informations complémentaires.
 
-Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (clique de la souris, touche du clavier pressée, etc.), Sielo vous fournira alors toutes le informations dont vous aurez besoin (objet où l'événement est appelé, le type de l'objet, etc.).
+Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (clic de la souris, touche du clavier pressée, etc.), Sielo vous fournira alors toutes le informations dont vous aurez besoin (objet d'où l'événement est appelé, le type de l'objet, etc.).
 
 ## Et à la fin ?
 C'est vrai ça, tout ça c'est bien, mais après ? Et bien, vous pouvez compiler. Vous devriez vous retrouver avec un fichier : 
