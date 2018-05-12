@@ -149,7 +149,7 @@ Le SSS permet aussi des choses que le CSS ne permet pas. Il existe notament des 
 
 variable | valeur 
 -------- | ------
-$ulighness | Indique si le thème est en version sombre où foncé (vaut soit `dark` soit `light`).
+$ulightness | Indique si le thème est en version sombre où foncé (vaut soit `dark` soit `light`).
 
 Sielo permet aussi d'utiliser certaines fonctions : 
 
