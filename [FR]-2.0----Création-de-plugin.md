@@ -10,7 +10,7 @@ Et oui, les plugins de Sielo ont une certaine structure. Il y a les fichiers que
  - MyPlugin.pro - Ce fichier est utilisé pour le système de build. On en fera une utilisation normale.
  - MyPlugin.hpp - Ce fichier est le fichier principal. C'est un peu comme le main. Vous y mettrez une classe `MyPlugin` qui devra __obligatoirement hérité de `PluginInterface`__ dans laquelle il y aura aussi les informations du plugin comme son nom, une description, la version, etc.
 #### Les fichiers facultatifs
- - MyPlugin.qrc - Utiliser pour le système de ressources de Qt.
+ - MyPlugin.qrc - Utilisé pour le système de ressources de Qt.
  - Les autres classes - vous pouvez en créer autant que vous le souhaitez.
  - Les traductions - Nous n'imposons rien.
 
