@@ -11,13 +11,13 @@ Une fois que vous avez votre projet de prêt, il va falloir y mettre un interfac
 
 namespace Sn
 {
-class DemoPlugin: public QObject, public PluginInterface {
+class MyPlugin: public QObject, public PluginInterface {
 	Q_OBJECT
         Q_INTERFACES(Sn::PluginInterface)
 	Q_PLUGIN_METADATA(IID "com.me.MyPlugin")
 
 public:
-	DemoPlugin();
+	MyPlugin();
 
 	PluginProp pluginProp();
 	void init(InitState state, const QString& settingsPath);
@@ -28,5 +28,42 @@ public:
 ```
 *MyPlugin.cpp*
 ```cpp
+#include "MyPlugin.hpp"
+
+#include "Application.hpp"
+
+MyPlugin::MyPlugin()
+{
+	// Empty
+}
+
+PluginProp MyPlugin::pluginProp()
+{
+	PluginProp props{};
+
+	props.name = "My Plugin";
+	props.info = "Short plugin description";
+	props.desc = "Plugin description";
+	props.version = "1.0.0";
+	props.author = "Victor DENIS <victordenis01@gmail.com";
+	props.hasSettings = false;
+
+	return props;
+}
+
+void MyPlugin::init(InitState state, const QString& settingsPath)
+{
+	// ...
+}
+
+void MyPlugin::unload()
+{
+	// ...
+}
+
+bool MyPlugin::testPlugin()
+{
+	return Application::currentVersion == "1.17.04";
+}
 ```
 ### Décomposons
