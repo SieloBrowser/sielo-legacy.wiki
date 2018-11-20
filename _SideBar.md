@@ -8,6 +8,8 @@
  - [le SSS](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.3---Le-SSS-(Sielo-Style-Sheet)-:-cr%C3%A9ation-de-th%C3%A8me)
 ### Chapitre 3
  - [Compiler et déployer son thème](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.4---Compiler-et-d%C3%A9ployer-son-th%C3%A8me-:-cr%C3%A9ation-de-th%C3%A8me)
+### Annexe
+ - [Propriétés CSS](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-Annexe-%7C-propri%C3%A9t%C3%A9-CSS-des-th%C3%A8mes)
 
 ## Création de plugin
 ### Chapitre 1
