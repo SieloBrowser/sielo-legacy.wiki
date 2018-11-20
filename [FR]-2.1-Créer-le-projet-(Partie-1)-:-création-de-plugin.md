@@ -12,7 +12,7 @@ Lorsqu'on créer le projet, il faut au minimum link l'API de Sielo (le projet "C
 
 ```cmake
 cmake_minimum_required(VERSION 3.6)
-project(demo-plugin)
+project(my-plugin)
  
 # Set paths 
 set(CMAKE_PREFIX_PATH C:/Qt/5.11.2/msvc2017_64/) # <Set Path to Qt>
@@ -56,10 +56,10 @@ find_package(Qt5WebEngineWidgets 5.11.2 REQUIRED)
 set(SIELO_LIBS Core Qt5::Widgets Qt5::WebEngine Qt5::Sql Qt5::WebEngineWidgets)
  
 # Output of the plugin (it has to be "MODULE") 
-add_library(demo-plugin MODULE ${SOURCE_FILES} ${QRC_FILES})
+add_library(my-plugin MODULE ${SOURCE_FILES} ${QRC_FILES})
  
 # Link librairies 
-target_link_libraries(demo-plugin PRIVATE ${SIELO_LIBS})
+target_link_libraries(my-plugin PRIVATE ${SIELO_LIBS})
 ```
 
 ## Création du projet avec QMake
