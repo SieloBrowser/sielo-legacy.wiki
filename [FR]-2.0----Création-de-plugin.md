@@ -1,11 +1,14 @@
 # Sielo et les plugins
 Bienvenue sur cette petite suite de tutoriels qui a pour but d'expliquer ce qu'est un plugin pour Sielo et vous apprendre à en réaliser.
 
-## Détails techniques
-Avant de commencer, il vous faut impérativement savoir que les plugins sont fait en C++. Vous aurez à votre disposition toute la puissance de Qt, mais aussi l'API de Sielo ! Si ni Qt, ni C++ ne vous parle, je vous conseille d'aller apprendre ce merveilleux langage avec un [très bon cours](https://zestedesavoir.com/tutoriels/822/la-programmation-en-c-moderne/) sur Zest de Savoir ou, pour ceux qui n'ont pas peur de l'anglais, avec le livre [C++ primer (5eme edition)](https://www.amazon.com/Primer-5th-Stanley-B-Lippman/dp/0321714113).
+## Avant de commencer
+> La toute première chose à noter est qu'il existe [un plugin de demo open source et commenté](https://github.com/SieloBrowser/DemoPlugin) qui peut servir de base et aider a la compréhension. 
+
+Il vous faut impérativement savoir que les plugins sont fait en C++. Vous aurez à votre disposition toute la puissance de Qt, mais aussi l'API de Sielo ! Si ni Qt, ni C++ ne vous parle, je vous conseille d'aller apprendre ce merveilleux langage avec un [très bon cours](https://zestedesavoir.com/tutoriels/822/la-programmation-en-c-moderne/) sur Zest de Savoir ou, pour ceux qui n'ont pas peur de l'anglais, avec le livre [C++ primer (5eme edition)](https://www.amazon.com/Primer-5th-Stanley-B-Lippman/dp/0321714113).
 
 ## Tout une structure
-Et oui, les plugins de Sielo ont une certaine structure. Il y a les fichiers que vous devrez forcément créé, et ceux qui sont facultatifs. _je partirais du principe que vous utilisez QMake_
+Les plugins de Sielo ont une certaine structure. Il y a les fichiers que vous devrez forcément créé, et ceux qui sont facultatifs. *je partirais du principe que vous utilisez QMake*
+
 #### Les fichiers obligatoire
  - MyPlugin.pro - Ce fichier est utilisé pour le système de build. On en fera une utilisation normale.
  - MyPlugin.hpp - Ce fichier est le fichier principal. C'est un peu comme le main. Vous y mettrez une classe `MyPlugin` qui devra __obligatoirement hérité de `PluginInterface`__ dans laquelle il y aura aussi les informations du plugin comme son nom, une description, la version, etc.
