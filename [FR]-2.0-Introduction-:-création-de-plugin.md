@@ -1,4 +1,5 @@
-# Sielo et les plugins
+# Introduction : création de plugin
+
 Bienvenue sur cette petite suite de tutoriels qui a pour but d'expliquer ce qu'est un plugin pour Sielo et vous apprendre à en réaliser.
 
 ## Avant de commencer
