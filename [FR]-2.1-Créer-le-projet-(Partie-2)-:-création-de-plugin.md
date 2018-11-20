@@ -2,7 +2,8 @@
 ## Créer l'interface
 Une fois que vous avez votre projet de prêt, il va falloir y mettre un interface à Sielo. C'est cette classe qui permettra la communication avec le navigateur et elle doit hériter à la fois de `QObject` et de `PluginInterface`.
 
-*Code de base de l'interface*
+### Code de base de l'interface
+*MyPlugin.hpp*
 ```cpp
 #include "Plugins/PluginInterface.hpp"
 
@@ -25,3 +26,7 @@ public:
 };
 }
 ```
+*MyPlugin.cpp*
+```cpp
+```
+### Décomposons
