@@ -21,10 +21,12 @@ Les plugins de Sielo ont une certaine structure. Il y a les fichiers que vous de
 > Cette partie résume assez rapidement le fonctionnement des plugins. Chaques points sera revu en détail dans les chapitres suivant. 
 
 Souvent les plugins on besoin d'interagir avec le navigateur. Et pour cela, quoi de mieux que de "discuter" avec le navigateur ? 
+
 Sielo averti tous les plugins lorsque : 
  - une page web est créée​ - Sielo donne alors au plugin un pointeur sur la page 
  - une fenêtre est créée - Sielo donne alors au plugin un pointeur sur la fenêtre
  - la page web veut charger quelque chose - Sielo donne alors au plugin un pointeur sur la page en question, l'URL qui va être chargée, et quelques informations complémentaires.
+- Et bien d'autre... 
 
 Et vous pouvez aussi demander à Sielo de vous avertir pour tout événement (clic de la souris, touche du clavier pressée, etc.), Sielo vous fournira alors toutes le informations dont vous aurez besoin (objet d'où l'événement est appelé, le type de l'objet, etc.).
 
