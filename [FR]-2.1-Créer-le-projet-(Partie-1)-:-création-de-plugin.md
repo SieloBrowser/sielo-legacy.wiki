@@ -53,7 +53,7 @@ find_package(Qt5Sql 5.11.2 REQUIRED)
 find_package(Qt5WebEngineWidgets 5.11.2 REQUIRED)
  
 # Set libs used by the plugin (don't forger "Core" for Sielo's API) 
-set(SIELO_LIBS Core Qt5::Widgets Qt5::WebEngine Qt5::Sql Qt5::WebEngineWidgets)
+set(SIELO_LIBS SieloCore Qt5::Widgets Qt5::WebEngine Qt5::Sql Qt5::WebEngineWidgets)
  
 # Output of the plugin (it has to be "MODULE") 
 add_library(my-plugin MODULE ${SOURCE_FILES} ${QRC_FILES})
