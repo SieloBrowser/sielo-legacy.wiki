@@ -1,8 +1,8 @@
-# <English>
+# {English} 
 ## Building 
  - [Build Sielo](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BEN%5D-Build-Sielo) 
 
-# <Français>
+# {Français} 
 ## Création de thème
 ### Chapitre 1
  - [Introduction](https://github.com/SieloBrowser/SieloBrowser/wiki/%5BFR%5D-1.0-Introduction-:-cr%C3%A9ation-de-th%C3%A8me)
