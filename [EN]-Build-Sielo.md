@@ -29,6 +29,6 @@ You simply have to open the root CMakeLists.txt in QtCreator as a project.
 You simply have to open the root CMakeLists.txt in CLion as a project.
 
 ### In command line
-Open a terminal in the root of Sielo and simple execute this command : `mkdir build && cd build && cmake .. && make -j2`
+Open a terminal in the root of Sielo and simple execute this command : `cmake make CMakeLists.txt && make`
 
 > On macOS, the `cmake` command is located in `Applications/Cmake.app/Contents/bin/cmake` !
